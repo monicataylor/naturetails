@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nature Tails Dog Walking | Kilmarnock, Ayrshire</title>
+<meta name="description" content="Nature Tails is a friendly dog walking service in Kilmarnock, Ayrshire. Countryside adventures, happy tails and muddy paws. Do your furry friends need walked? We'll lead the way.">
+<meta name="theme-color" content="#3EC1D3">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/favicon.png">
+<meta property="og:title" content="Nature Tails Dog Walking | Kilmarnock">
+<meta property="og:description" content="Do your furry friends need walked? We'll lead the way. Countryside dog walks around Kilmarnock, Ayrshire.">
+<meta property="og:image" content="https://naturetails.vercel.app/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/img/bernese-walk-1200.webp" imagesrcset="/img/bernese-walk-720.webp 720w, /img/bernese-walk-1200.webp 1200w" imagesizes="(max-width: 900px) 88vw, 44vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nature Tails Dog Walking","description":"Dog walking service in Kilmarnock, Ayrshire","email":"naturetails01@gmail.com","image":"https://naturetails.vercel.app/img/og.jpg","address":{"@type":"PostalAddress","addressLocality":"Kilmarnock","addressRegion":"Ayrshire","addressCountry":"GB"},"sameAs":["https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/"]}
+</script>
+<style>
+:root{
+  --teal:#3EC1D3; --teal-d:#1FA3B6; --teal-dd:#137d8c; --teal-l:#E6F7FA; --teal-xl:#F3FBFD;
+  --ink:#111111; --ink-2:#2b2f33; --muted:#5d666d; --line:#e3eef1; --white:#fff;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+  --shadow:0 18px 50px -20px rgba(17,60,70,.28);
+  --shadow-sm:0 8px 24px -12px rgba(17,60,70,.25);
+  --maxw:1200px;
+  --pad:clamp(18px,4vw,40px);
+  --head:'Oswald',Impact,'Arial Narrow',sans-serif;
+  --body:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink-2);background:#fff;line-height:1.65;font-size:16.5px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);color:var(--ink);line-height:1.08;margin:0 0 .5em;letter-spacing:.3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.6rem,6.4vw,4.9rem)}
+h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+h3{font-size:1.35rem;letter-spacing:.5px}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--teal-dd);background:var(--teal-l);padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.eyebrow svg{width:14px;height:14px}
+.hl{color:var(--teal-d)}
+.lead{font-size:1.1rem;color:var(--muted)}
+section{position:relative}
+.sec{padding:clamp(64px,9vw,110px) 0}
+.center{text-align:center}
+.sec-head{max-width:680px;margin:0 auto clamp(34px,5vw,54px);text-align:center}
+.sec-head .lead{margin:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--body);font-weight:800;font-size:1rem;padding:15px 26px;border-radius:99px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;white-space:nowrap;min-height:52px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--teal-dd);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn-teal{background:var(--teal);color:var(--ink)}
+.btn-teal:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--teal-d);outline-offset:3px;border-radius:6px}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+.hdr.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(0,0,0,.35)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:44px;height:44px;border-radius:12px;background:var(--teal);display:grid;place-items:center;flex:none}
+.brand-mark img{width:31px;height:auto}
+.brand-name{font-family:var(--head);font-weight:700;font-size:1.45rem;letter-spacing:1.5px;color:var(--ink);line-height:1}
+.brand-name small{display:block;font-family:var(--body);font-weight:700;font-size:.62rem;letter-spacing:2.4px;color:var(--teal-dd);margin-top:3px}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{font-weight:700;font-size:.96rem;text-decoration:none;color:var(--ink-2);padding:9px 13px;border-radius:99px;transition:background .2s,color .2s}
+.nav a:hover{background:var(--teal-l);color:var(--teal-dd)}
+.hdr-cta{display:flex;align-items:center;gap:10px}
+.hdr-cta .btn{padding:11px 20px;min-height:44px;font-size:.93rem}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:2px solid var(--ink);background:#fff;cursor:pointer;align-items:center;justify-content:center;padding:0}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2.5px;background:var(--ink);border-radius:2px;position:relative;transition:transform .25s,background .25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6.5px}.burger span::after{top:6.5px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6.5px) rotate(-45deg)}
+.mnav{display:none}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--teal-xl) 0%,#fff 100%);overflow:hidden;padding:clamp(36px,6vw,80px) 0 clamp(56px,8vw,96px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--teal) 1.4px,transparent 1.6px);background-size:26px 26px;opacity:.13;-webkit-mask-image:linear-gradient(90deg,#000 0,transparent 55%);mask-image:linear-gradient(90deg,#000 0,transparent 55%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center;position:relative}
+.hero h1 .line2{display:block;color:var(--teal-d)}
+.hero .lead{max-width:520px;font-size:1.14rem}
+.hero-tag{font-family:var(--head);font-weight:500;letter-spacing:1.6px;text-transform:uppercase;font-size:1rem;color:var(--ink);margin:-4px 0 18px;display:flex;align-items:center;gap:10px}
+.hero-tag::before{content:"";width:34px;height:3px;background:var(--teal);border-radius:2px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
+.trust{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.avatars{display:flex}
+.avatars img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;margin-left:-12px;box-shadow:0 4px 12px -4px rgba(0,0,0,.3)}
+.avatars img:first-child{margin-left:0}
+.trust-txt{font-size:.93rem;line-height:1.35;color:var(--muted)}
+.trust-txt b{color:var(--ink);font-size:1rem;display:flex;align-items:center;gap:6px}
+.stars{color:#F5B301;letter-spacing:1px}
+.hero-art{position:relative;justify-self:center;width:min(100%,500px);aspect-ratio:1/1.08}
+.blob-bg{position:absolute;inset:4% -2% -2% 6%;background:var(--teal);border-radius:58% 42% 47% 53% / 46% 54% 46% 54%;animation:morph 12s ease-in-out infinite}
+.hero-photo{position:absolute;inset:0 6% 4% 0;border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;animation:morph2 14s ease-in-out infinite}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+@keyframes morph{0%,100%{border-radius:58% 42% 47% 53% / 46% 54% 46% 54%}50%{border-radius:45% 55% 58% 42% / 55% 43% 57% 45%}}
+@keyframes morph2{0%,100%{border-radius:46% 54% 42% 58% / 52% 44% 56% 48%}50%{border-radius:54% 46% 52% 48% / 44% 54% 46% 56%}}
+.float-card{position:absolute;background:#fff;border-radius:var(--r-md);box-shadow:var(--shadow);padding:12px 16px;display:flex;align-items:center;gap:11px;font-weight:800;color:var(--ink);font-size:.92rem;line-height:1.2;z-index:2}
+.float-card small{display:block;font-weight:600;color:var(--muted);font-size:.78rem}
+.float-card .ic{width:40px;height:40px;border-radius:12px;background:var(--teal-l);display:grid;place-items:center;flex:none}
+.float-card .ic svg{width:22px;height:22px;color:var(--teal-dd)}
+.fc1{left:-4%;bottom:14%;animation:bob 5s ease-in-out infinite}
+.fc2{right:-2%;top:9%;animation:bob 6s ease-in-out infinite .8s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.paw-deco{position:absolute;width:38px;opacity:.18;color:var(--teal-dd)}
+
+/* highlights strip */
+.strip{margin-top:-34px;position:relative;z-index:3}
+.strip-in{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);padding:10px}
+.hi{display:flex;align-items:center;gap:14px;padding:18px 20px;border-right:1px dashed var(--line)}
+.hi:last-child{border-right:0}
+.hi .ic{width:52px;height:52px;border-radius:16px;background:var(--teal);display:grid;place-items:center;flex:none}
+.hi .ic svg{width:26px;height:26px;color:var(--ink)}
+.hi b{display:block;font-family:var(--head);text-transform:uppercase;letter-spacing:.6px;color:var(--ink);font-size:1.08rem;line-height:1.15}
+.hi span{font-size:.88rem;color:var(--muted);line-height:1.3;display:block}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.collage{position:relative;aspect-ratio:1/1.02;max-width:540px;width:100%}
+.collage .c1{position:absolute;left:0;top:0;width:68%;height:82%;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+.collage .c2{position:absolute;right:0;bottom:0;width:52%;height:56%;border-radius:var(--r-lg);overflow:hidden;border:7px solid #fff;box-shadow:var(--shadow)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1 img{object-position:50% 45%}
+.collage .badge{position:absolute;left:6%;bottom:4%;background:var(--ink);color:#fff;border-radius:var(--r-md);padding:16px 18px;display:flex;gap:12px;align-items:center;max-width:58%;box-shadow:var(--shadow)}
+.collage .badge img{width:44px;height:auto}
+.collage .badge b{font-family:var(--head);text-transform:uppercase;letter-spacing:.8px;display:block;font-size:1rem;line-height:1.15}
+.collage .badge span{font-size:.8rem;opacity:.8;line-height:1.3;display:block}
+.ticks{list-style:none;padding:0;margin:22px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-weight:700;color:var(--ink);font-size:.98rem;line-height:1.35}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat;margin-top:1px}
+
+/* peeking pack */
+.peek{background:var(--teal);overflow:hidden;padding:clamp(56px,8vw,90px) 0}
+.peek h2{color:var(--ink)}
+.peek .lead{color:#0f3b42}
+.peek-row{display:flex;gap:clamp(10px,1.6vw,18px);justify-content:center;margin-top:34px;padding:0 var(--pad)}
+.peek-row figure{margin:0;flex:1 1 0;max-width:210px;aspect-ratio:3/4;border-radius:999px 999px var(--r-md) var(--r-md);overflow:hidden;border:5px solid #fff;box-shadow:0 16px 34px -18px rgba(0,0,0,.45);transition:transform .35s}
+.peek-row figure:nth-child(even){transform:translateY(26px)}
+.peek-row figure:hover{transform:translateY(-6px)}
+.peek-row img{width:100%;height:100%;object-fit:cover}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.svc-img{aspect-ratio:4/3;position:relative}
+.svc-ph{position:absolute;inset:0;overflow:hidden}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc:hover .svc-img img{transform:scale(1.05)}
+.svc-ic{position:absolute;left:20px;bottom:-26px;width:56px;height:56px;border-radius:16px;background:var(--teal);display:grid;place-items:center;border:4px solid #fff}
+.svc-ic svg{width:26px;height:26px;color:var(--ink)}
+.svc-body{padding:40px 24px 26px;display:flex;flex-direction:column;flex:1}
+.svc-body p{color:var(--muted);font-size:.98rem}
+.svc-link{margin-top:auto;font-weight:800;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.svc-link svg{width:18px;height:18px;transition:transform .2s}
+.svc-link:hover{color:var(--teal-dd)}
+.svc-link:hover svg{transform:translateX(4px)}
+.svc-note{text-align:center;color:var(--muted);font-size:.95rem;margin-top:30px}
+
+/* steps */
+.steps-sec{background:var(--teal-xl)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r-lg);padding:34px 28px 30px;position:relative;box-shadow:var(--shadow-sm)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-weight:700;font-size:3.3rem;line-height:1;color:var(--teal);display:block;margin-bottom:14px}
+.step p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* gallery */
+.gal{columns:4 240px;column-gap:16px}
+.gal button{display:block;width:100%;margin:0 0 16px;padding:0;border:0;background:none;cursor:zoom-in;border-radius:var(--r-md);overflow:hidden;break-inside:avoid;position:relative}
+.gal img{width:100%;height:auto;transition:transform .5s}
+.gal button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(17,17,17,.35));opacity:0;transition:opacity .3s}
+.gal button:hover img{transform:scale(1.04)}
+.gal button:hover::after{opacity:1}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(10,20,22,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-width:min(92vw,1100px);max-height:86vh;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.lb-btn svg{width:22px;height:22px}
+.lb-close{top:18px;right:18px}.lb-prev{left:18px;top:50%;transform:translateY(-50%)}.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+
+/* reviews */
+.rev-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,60px);align-items:center}
+.rev-score{background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:clamp(30px,4vw,44px);position:relative;overflow:hidden}
+.rev-score::after{content:"";position:absolute;right:-40px;bottom:-30px;width:220px;height:190px;background:url(/img/dog-teal.png) center/contain no-repeat;opacity:.18}
+.rev-score .big{font-family:var(--head);font-size:clamp(3.6rem,7vw,5rem);line-height:1;color:var(--teal);font-weight:700}
+.rev-score h3{color:#fff;margin:.35em 0 .4em;font-size:1.5rem}
+.rev-score p{color:#c9d3d6}
+.rev-score .stars{font-size:1.35rem}
+.rev-list{display:grid;gap:18px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 26px;box-shadow:var(--shadow-sm)}
+.rev q{display:block;quotes:none;color:var(--ink-2);font-size:1.02rem;margin:8px 0 14px}
+.rev .who{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--ink)}
+.rev .who span{width:40px;height:40px;border-radius:50%;background:var(--teal);display:grid;place-items:center;font-family:var(--head);font-size:1.1rem}
+.rev .who small{display:block;font-weight:600;color:var(--muted);font-size:.8rem}
+.fb-card{background:var(--teal-xl);border:2px dashed var(--teal);border-radius:var(--r-lg);padding:clamp(26px,4vw,38px);text-align:center}
+.fb-card .fb-ic{width:64px;height:64px;border-radius:18px;background:#1877F2;display:grid;place-items:center;margin:0 auto 16px}
+.fb-card .fb-ic svg{width:34px;height:34px;color:#fff}
+.fb-card h3{margin-bottom:.4em}
+.fb-card p{color:var(--muted);max-width:440px;margin:0 auto 20px}
+
+/* cta band */
+.cta{padding:0 0 clamp(64px,9vw,110px)}
+.cta-in{background:var(--teal);border-radius:var(--r-lg);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(18px,3vw,36px);padding:clamp(26px,4vw,40px) clamp(24px,4vw,52px);position:relative;overflow:hidden}
+.cta-in::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.35) 1.4px,transparent 1.6px);background-size:22px 22px;-webkit-mask-image:linear-gradient(270deg,#000,transparent 60%);mask-image:linear-gradient(270deg,#000,transparent 60%)}
+.cta-img{width:clamp(96px,12vw,150px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;position:relative}
+.cta-img img{width:100%;height:100%;object-fit:cover}
+.cta h2{margin:0 0 .2em;font-size:clamp(1.7rem,3.4vw,2.5rem);position:relative}
+.cta p{margin:0;color:#0f3b42;font-weight:600;position:relative}
+.cta .btn{position:relative}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,64px);align-items:start}
+.cinfo{display:grid;gap:14px;margin-top:26px}
+.ci{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;transition:border-color .2s,background .2s;min-width:0}
+a.ci:hover{border-color:var(--teal);background:var(--teal-xl)}
+.ci .ic{width:46px;height:46px;border-radius:14px;background:var(--teal-l);display:grid;place-items:center;flex:none}
+.ci .ic svg{width:22px;height:22px;color:var(--teal-dd)}
+.ci b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:1.4px}
+.ci span{color:var(--ink-2);font-weight:700;word-break:break-word;overflow-wrap:anywhere}
+.form{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);padding:clamp(24px,4vw,40px);border:1px solid var(--line)}
+.form h3{font-size:1.6rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fld label{font-weight:800;font-size:.86rem;color:var(--ink)}
+.fld input,.fld select,.fld textarea{font:inherit;font-size:16px;padding:13px 15px;border:1.5px solid #d4e3e7;border-radius:12px;background:#fbfeff;color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--teal-d);box-shadow:0 0 0 4px rgba(62,193,211,.18)}
+.form .btn{width:100%}
+.form small{display:block;text-align:center;color:var(--muted);margin-top:12px;font-size:.84rem}
+
+/* footer */
+.ftr{background:var(--ink);color:#c5cdd0;padding:clamp(52px,7vw,76px) 0 28px}
+.ftr-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.ftr .brand-name{color:#fff}
+.ftr h4{color:#fff;font-family:var(--head);text-transform:uppercase;letter-spacing:1.2px;font-size:1.05rem;margin:0 0 14px;font-weight:600}
+.ftr ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.ftr a{text-decoration:none;color:#c5cdd0;transition:color .2s}
+.ftr a:hover{color:var(--teal)}
+.ftr p{max-width:340px;margin-top:16px;font-size:.95rem}
+.social{display:flex;gap:10px;margin-top:18px}
+.social a{width:42px;height:42px;border-radius:50%;background:#222;display:grid;place-items:center}
+.social a:hover{background:var(--teal);color:var(--ink)}
+.social svg{width:19px;height:19px}
+.ftr-bot{border-top:1px solid #2a2a2a;margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.86rem}
+
+/* snowfall */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.snow-toggle{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--ink);color:var(--ink);font:800 .82rem var(--body);padding:9px 14px;border-radius:99px;cursor:pointer;box-shadow:var(--shadow-sm)}
+.snow-toggle svg{width:16px;height:16px}
+
+/* chat */
+.chat-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:90;width:64px;height:64px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);transition:transform .25s}
+.chat-fab:hover{transform:scale(1.06)}
+.chat-fab img{width:36px;height:auto}
+.chat-fab .x{display:none;width:24px;height:24px}
+.chat-fab.open img{display:none}.chat-fab.open .x{display:block}
+.chat-fab .dot{position:absolute;top:4px;right:4px;width:14px;height:14px;border-radius:50%;background:var(--teal);border:3px solid #fff}
+.chat-fab.open .dot{display:none}
+.chat-hint{position:fixed;right:92px;bottom:calc(30px + env(safe-area-inset-bottom));z-index:89;background:#fff;color:var(--ink);font-weight:800;font-size:.88rem;padding:10px 14px;border-radius:14px 14px 4px 14px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.35s;pointer-events:none}
+.chat-hint.show{opacity:1;transform:none}
+.chat{position:fixed;right:18px;bottom:calc(94px + env(safe-area-inset-bottom));z-index:95;width:min(380px,calc(100vw - 36px));height:min(560px,calc(100vh - 130px));height:min(560px,calc(100dvh - 130px));background:#fff;border-radius:22px;box-shadow:0 30px 70px -20px rgba(0,0,0,.4);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(16px) scale(.98);pointer-events:none;transition:.28s;border:1px solid var(--line)}
+.chat.open{opacity:1;transform:none;pointer-events:auto}
+.chat-hd{background:var(--teal);padding:16px 18px;display:flex;align-items:center;gap:12px}
+.chat-hd .av{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.chat-hd .av img{width:30px}
+.chat-hd b{display:block;font-family:var(--head);text-transform:uppercase;letter-spacing:1px;color:var(--ink);font-size:1.05rem;line-height:1.1}
+.chat-hd small{color:#0f3b42;font-weight:700;font-size:.8rem;display:flex;align-items:center;gap:6px}
+.chat-hd small::before{content:"";width:8px;height:8px;border-radius:50%;background:#14a44d}
+.chat-hd .cls{margin-left:auto;background:rgba(255,255,255,.6);border:0;width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.chat-hd .cls svg{width:18px;height:18px}
+.chat-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--teal-xl);overscroll-behavior:contain}
+.msg{max-width:85%;padding:11px 14px;border-radius:16px;font-size:.94rem;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
+.msg.bot{background:#fff;color:var(--ink-2);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--ink);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg a{color:var(--teal-dd);font-weight:700}
+.typing{display:inline-flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--teal-d);animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:10px 14px 0;background:#fff}
+.chips button{font:700 .8rem var(--body);background:var(--teal-l);color:var(--teal-dd);border:0;border-radius:99px;padding:7px 12px;cursor:pointer}
+.chips button:hover{background:var(--teal);color:var(--ink)}
+.chat-in{display:flex;gap:8px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.chat-in input{flex:1;min-width:0;font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid #d4e3e7;border-radius:99px}
+.chat-in input:focus{outline:none;border-color:var(--teal-d)}
+.chat-in button{width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+.chat-in button svg{width:19px;height:19px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1080px){
+  .nav a{padding:9px 9px;font-size:.92rem}
+  .strip-in{grid-template-columns:repeat(2,1fr)}
+  .hi:nth-child(2){border-right:0}
+  .hi:nth-child(-n+2){border-bottom:1px dashed var(--line)}
+}
+@media (max-width:920px){
+  .nav,.hdr-cta .btn{display:none}
+  .burger{display:inline-flex}
+  .mnav{display:block;position:fixed;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(0,0,0,.3);padding:12px var(--pad) 22px;transform:translateY(-12px);opacity:0;pointer-events:none;transition:.25s;z-index:59;max-height:calc(100vh - 76px);overflow:auto}
+  .mnav.open{transform:none;opacity:1;pointer-events:auto}
+  .mnav a:not(.btn){display:block;padding:14px 4px;font-weight:800;font-size:1.08rem;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+  .mnav .btn{width:100%;margin-top:16px}
+  .hero .wrap{grid-template-columns:1fr;text-align:center}
+  .hero .lead{margin-left:auto;margin-right:auto}
+  .hero-tag{justify-content:center}
+  .hero-btns,.trust{justify-content:center}
+  .hero-art{order:-1;width:min(86%,430px);margin-bottom:6px}
+  .hero::before{-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%)}
+  .about .wrap,.rev-wrap,.contact .wrap{grid-template-columns:1fr}
+  .collage{margin:0 auto}
+  .svc-grid,.steps{grid-template-columns:1fr 1fr}
+  .cta-in{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .ftr-grid{grid-template-columns:1fr 1fr}
+  .ftr-grid > div:first-child{grid-column:1/-1}
+  .peek-row figure:nth-child(n+6){display:none}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .hdr .wrap{height:68px}
+  .mnav{top:68px;max-height:calc(100vh - 68px)}
+  .brand-mark{width:40px;height:40px}
+  .brand-name{font-size:1.25rem}
+  .hero{padding-top:26px}
+  .hero-art{width:min(92%,380px)}
+  .fc1{left:-2%;bottom:6%;padding:9px 12px;font-size:.84rem}
+  .fc2{right:-3%;top:4%;padding:9px 12px;font-size:.84rem}
+  .float-card .ic{width:34px;height:34px}
+  .float-card .ic svg{width:19px;height:19px}
+  .hero-btns{flex-direction:column;align-items:stretch;margin:24px 0 26px}
+  .hero-btns .btn{width:100%}
+  .strip{margin-top:-24px}
+  .strip-in{grid-template-columns:1fr 1fr;padding:6px}
+  .hi{flex-direction:column;text-align:center;gap:10px;padding:16px 10px}
+  .hi .ic{width:46px;height:46px}
+  .hi b{font-size:.98rem}
+  .hi span{font-size:.8rem}
+  .ticks{grid-template-columns:1fr}
+  .svc-grid,.steps{grid-template-columns:1fr}
+  .peek-row{gap:8px}
+  .peek-row figure{border-width:3px}
+  .peek-row figure:nth-child(n+5){display:none}
+  .peek-row figure:nth-child(even){transform:translateY(16px)}
+  .gal{columns:2;column-gap:10px}
+  .gal button{margin-bottom:10px;border-radius:12px}
+  .row2{grid-template-columns:1fr;gap:0}
+  .ftr-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .ftr-bot{flex-direction:column;text-align:center;align-items:center}
+  .collage .badge{max-width:66%;padding:12px 14px}
+  .collage .badge img{width:34px}
+  .lb-prev,.lb-next{top:auto;bottom:20px;transform:none}
+  .lb-prev{left:calc(50% - 64px)}.lb-next{right:calc(50% - 64px)}
+  .chat{right:10px;left:10px;width:auto;bottom:calc(88px + env(safe-area-inset-bottom));height:min(540px,calc(100dvh - 110px))}
+  .chat-fab{width:58px;height:58px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .snow-toggle{left:14px;bottom:calc(18px + env(safe-area-inset-bottom));padding:8px 12px}
+  .chat-hint{display:none}
+  .hero-tag::before{display:none}
+  .snow-toggle span{display:none}
+  .snow-toggle{padding:0;width:44px;height:44px;justify-content:center}
+}
+@media (max-width:360px){
+  .strip-in{grid-template-columns:1fr}
+  .hi{border-right:0!important;border-bottom:1px dashed var(--line)}
+  .hi:last-child{border-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 24 24"><path fill="currentColor" d="M12 13.2c-2.9 0-6 2.7-6 5.3 0 1.5 1.1 2.3 2.4 2.3 1.4 0 2.2-.8 3.6-.8s2.2.8 3.6.8c1.3 0 2.4-.8 2.4-2.3 0-2.6-3.1-5.3-6-5.3zM5.3 12.6c1.3-.4 1.8-2 1.3-3.6S4.7 6.5 3.4 6.9 1.6 8.9 2.1 10.5s1.9 2.5 3.2 2.1zm4-3.3c1.5 0 2.6-1.6 2.6-3.6S10.8 2.1 9.3 2.1 6.7 3.7 6.7 5.7s1.1 3.6 2.6 3.6zm5.4 0c1.5 0 2.6-1.6 2.6-3.6s-1.1-3.6-2.6-3.6-2.6 1.6-2.6 3.6 1.1 3.6 2.6 3.6zm5.9-2.4c-1.3-.4-2.8.5-3.3 2.1s0 3.2 1.3 3.6 2.8-.5 3.3-2.1-.1-3.2-1.3-3.6z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></g></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0114 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="tree" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-6"/><path d="M12 2l6 8h-3l4 6H5l4-6H6z"/></g></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 20s-7.5-4.6-9.2-9.3C1.6 7.4 3.8 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.4 0 5.6 3.4 4.4 6.7C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.3-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 010 6.8M18 14.8c1.8.7 3.1 2.6 3.5 5.2"/></g></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path fill="currentColor" d="M3.4 20.4l17.4-7.5a1 1 0 000-1.8L3.4 3.6a.9.9 0 00-1.3 1l1.6 6.1L13 12l-9.3 1.3-1.6 6.1a.9.9 0 001.3 1z"/></symbol>
+  <symbol id="snowflake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4 6.5l16 11M20 6.5l-16 11M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></g></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Nature Tails home">
+      <span class="brand-mark"><img src="/img/dog-black.png" alt="" width="132" height="112"></span>
+      <span class="brand-name">NATURE TAILS<small>DOG WALKING · KILMARNOCK</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#pack">The Pack</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-dark" href="#contact">Book a walk <svg><use href="#arrow"/></svg></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#how">How it works</a>
+  <a href="#pack">The Pack</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a class="btn btn-dark" href="#contact">Book a walk <svg><use href="#arrow"/></svg></a>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow"><svg><use href="#paw"/></svg> Kilmarnock &amp; East Ayrshire</span>
+      <h1>Fresh Air. Happy Tails.<span class="line2">Muddy Paws.</span></h1>
+      <p class="hero-tag">Do your furry friends need walked? We'll lead the way</p>
+      <p class="lead">Nature Tails takes your dog out into the open Ayrshire countryside for proper outdoor adventures: zoomies, sniffs, new friends and a tired, happy pup back home at the end of the day.</p>
+      <div class="hero-btns">
+        <a class="btn btn-dark" href="#contact">Book a meet &amp; greet <svg><use href="#arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener"><svg><use href="#fb"/></svg> Message us on Facebook</a>
+      </div>
+      <div class="trust">
+        <div class="avatars">
+          <img src="/img/golden-720.webp" alt="" width="44" height="44">
+          <img src="/img/springer-720.webp" alt="" width="44" height="44">
+          <img src="/img/heeler-720.webp" alt="" width="44" height="44">
+          <img src="/img/cockapoo-720.webp" alt="" width="44" height="44">
+        </div>
+        <div class="trust-txt"><b><span class="stars">★★★★★</span> 77 Facebook reviews</b>Loved by local dogs (and their humans)</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="blob-bg"></div>
+      <div class="hero-photo">
+        <img src="/img/bernese-walk-1200.webp" srcset="/img/bernese-walk-720.webp 720w, /img/bernese-walk-1200.webp 1200w" sizes="(max-width: 900px) 88vw, 44vw" alt="Happy Bernese Mountain Dog trotting across a sunny field on a Nature Tails walk" width="1200" height="1600" fetchpriority="high">
+      </div>
+      <div class="float-card fc1"><span class="ic"><svg><use href="#tree"/></svg></span><span>Countryside walks<small>Open fields &amp; fresh air</small></span></div>
+      <div class="float-card fc2"><span class="ic"><svg><use href="#heart"/></svg></span><span>Treated like family<small>Every single walk</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-in rv">
+      <div class="hi"><span class="ic"><svg><use href="#tree"/></svg></span><div><b>Outdoor adventures</b><span>Real off-road countryside</span></div></div>
+      <div class="hi"><span class="ic"><svg><use href="#users"/></svg></span><div><b>Small pack walks</b><span>Social, happy &amp; supervised</span></div></div>
+      <div class="hi"><span class="ic"><svg><use href="#camera"/></svg></span><div><b>Happy, tired dogs</b><span>Home ready for a nap</span></div></div>
+      <div class="hi"><span class="ic"><svg><use href="#shield"/></svg></span><div><b>Safe hands</b><span>Your dog's wellbeing first</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="collage rv">
+      <div class="c1"><img src="/img/heeler-720.webp" alt="Happy heeler cross grinning on a Nature Tails walk" loading="lazy" width="720" height="960"></div>
+      <div class="c2"><img src="/img/collie-boxer-720.webp" alt="Border Collie in a rain coat and a Boxer playing with a ball" loading="lazy" width="720" height="960"></div>
+      <div class="badge"><img src="/img/dog-teal.png" alt="" width="132" height="112"><div><b>We'll lead the way</b><span>Local dog walking in Kilmarnock</span></div></div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow"><svg><use href="#paw"/></svg> About Nature Tails</span>
+      <h2>Every walk is a <span class="hl">big adventure</span></h2>
+      <p class="lead">Leaving your dog at home all day while you're at work isn't easy. Nature Tails gives them what they really need: exercise, fresh air, other dogs to play with and someone who genuinely loves them.</p>
+      <p>We head out to open green spaces around Kilmarnock where dogs can run, sniff, play and just be dogs. Whether yours is a bouncy young spaniel or a gentle golden oldie, every walk is matched to their energy, their personality and the weather (cosy coats included).</p>
+      <ul class="ticks">
+        <li>Walks that suit your dog's age &amp; energy</li>
+        <li>Friendly, well-matched walking groups</li>
+        <li>Lots of fresh air &amp; play</li>
+        <li>Cosy coats on chilly days</li>
+      </ul>
+      <a class="btn btn-dark" href="#contact">Get in touch <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- MEET THE PACK STRIP -->
+<section class="peek">
+  <div class="wrap center">
+    <span class="eyebrow" style="background:#fff"><svg><use href="#paw"/></svg> Meet the pack</span>
+    <h2>Happy dogs, every single day</h2>
+    <p class="lead" style="max-width:620px;margin:0 auto">Just a few of the good boys and girls who head out with Nature Tails.</p>
+  </div>
+  <div class="peek-row">
+    <figure class="rv"><img src="/img/springer-720.webp" alt="Springer Spaniel sitting in a field" loading="lazy" width="720" height="960"></figure>
+    <figure class="rv"><img src="/img/golden-720.webp" alt="Golden Retriever smiling" loading="lazy" width="720" height="960"></figure>
+    <figure class="rv"><img src="/img/bernese-smile-720.webp" alt="Bernese Mountain Dog looking up" loading="lazy" width="720" height="960"></figure>
+    <figure class="rv"><img src="/img/cocker-720.webp" alt="Cocker Spaniel in a blue fleece" loading="lazy" width="720" height="934"></figure>
+    <figure class="rv"><img src="/img/terrier-run-720.webp" alt="Scruffy terrier running happily" loading="lazy" width="720" height="960"></figure>
+    <figure class="rv"><img src="/img/cockapoo-720.webp" alt="Cockapoo in the sunshine" loading="lazy" width="720" height="960"></figure>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow"><svg><use href="#paw"/></svg> What we offer</span>
+      <h2>Walks your dog will <span class="hl">love</span></h2>
+      <p class="lead">Simple, reliable dog walking around Kilmarnock, built around your routine and your dog.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="svc-img"><div class="svc-ph"><img src="/img/pack-play-720.webp" alt="Dogs playing together in a field" loading="lazy" width="720" height="960"></div><span class="svc-ic"><svg><use href="#users"/></svg></span></div>
+        <div class="svc-body"><h3>Group adventures</h3><p>Social countryside walks with a small, friendly pack. Perfect for confident, playful dogs who love company.</p><a class="svc-link" href="#contact">Ask about group walks <svg><use href="#arrow"/></svg></a></div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><div class="svc-ph"><img src="/img/springer-720.webp" alt="Springer Spaniel waiting for its walk" loading="lazy" width="720" height="960" style="object-position:50% 30%"></div><span class="svc-ic"><svg><use href="#paw"/></svg></span></div>
+        <div class="svc-body"><h3>Solo walks</h3><p>One-to-one time for nervous, reactive, elderly or recovering dogs who do best with a calmer, quieter walk.</p><a class="svc-link" href="#contact">Ask about solo walks <svg><use href="#arrow"/></svg></a></div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><div class="svc-ph"><img src="/img/cocker-720.webp" alt="Young Cocker Spaniel running" loading="lazy" width="720" height="934" style="object-position:50% 45%"></div><span class="svc-ic"><svg><use href="#clock"/></svg></span></div>
+        <div class="svc-body"><h3>Puppy &amp; drop-in visits</h3><p>Shorter visits for puppies and dogs who need a toilet break, a play and some company during the day.</p><a class="svc-link" href="#contact">Ask about visits <svg><use href="#arrow"/></svg></a></div>
+      </article>
+    </div>
+    <p class="svc-note">Prices and availability are confirmed when you get in touch. Every dog starts with a meet &amp; greet.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec steps-sec" id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow" style="background:#fff"><svg><use href="#paw"/></svg> How it works</span>
+      <h2>Getting started is <span class="hl">easy</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Say hello</h3><p>Send us an email or a Facebook message with a little about your dog and the days you need.</p></div>
+      <div class="step rv"><h3>Meet &amp; greet</h3><p>We'll meet you and your dog to chat about their routine, recall, quirks and favourite things.</p></div>
+      <div class="step rv"><h3>Let the adventures begin</h3><p>Your dog heads out for their walks and comes home happy, tired and ready for a nap.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="pack">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow"><svg><use href="#camera"/></svg> From our walks</span>
+      <h2>Snapshots from the <span class="hl">field</span></h2>
+      <p class="lead">Sunshine, zoomies and big smiles. Tap any photo to see it full size.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button data-full="/img/bernese-smile-1200.webp"><img src="/img/bernese-smile-720.webp" alt="Bernese Mountain Dog with a huge smile" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/collie-boxer-1200.webp"><img src="/img/collie-boxer-720.webp" alt="Border Collie and Boxer playing" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/golden-1200.webp"><img src="/img/golden-720.webp" alt="Golden Retriever in the sun" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/terrier-run-1200.webp"><img src="/img/terrier-run-720.webp" alt="Scruffy terrier running across the field" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/cockapoo-1200.webp"><img src="/img/cockapoo-720.webp" alt="Cockapoo standing on the grass" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/heeler-1200.webp"><img src="/img/heeler-720.webp" alt="Heeler cross grinning at the camera" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/pack-play-1200.webp"><img src="/img/pack-play-720.webp" alt="Dogs in coats playing together" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/springer-1200.webp"><img src="/img/springer-720.webp" alt="Springer Spaniel named Dodger sitting nicely" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/cocker-1200.webp"><img src="/img/cocker-720.webp" alt="Cocker Spaniel in a fleece" loading="lazy" width="720" height="934"></button>
+      <button data-full="/img/walker-pack-1200.webp"><img src="/img/walker-pack-720.webp" alt="Dogs gathered around their walker" loading="lazy" width="720" height="960"></button>
+      <button data-full="/img/bernese-walk-1200.webp"><img src="/img/bernese-walk-720.webp" alt="Bernese Mountain Dog trotting" loading="lazy" width="720" height="960"></button>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="rev-wrap">
+      <div class="rev-score rv">
+        <span class="stars">★★★★★</span>
+        <div class="big">77</div>
+        <h3>Reviews on Facebook</h3>
+        <p>Local dog owners across Kilmarnock trust Nature Tails with their best friends. Read what they say, or leave your own.</p>
+        <a class="btn btn-teal" href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener">Read our reviews <svg><use href="#arrow"/></svg></a>
+      </div>
+      <div class="rev-list rv" id="revList">
+        <!-- REVIEWS:START -->
+        <div class="fb-card">
+          <div class="fb-ic"><svg><use href="#fb"/></svg></div>
+          <h3>What dog owners are saying</h3>
+          <p>Our reviews and recommendations live on our Facebook page, alongside daily photos from our walks.</p>
+          <a class="btn btn-dark" href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener"><svg><use href="#fb"/></svg> See reviews on Facebook</a>
+        </div>
+        <!-- REVIEWS:END -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-in rv">
+      <div class="cta-img"><img src="/img/golden-720.webp" alt="" loading="lazy" width="720" height="960"></div>
+      <div><h2>Ready for their next adventure?</h2><p>Get in touch today to arrange a meet &amp; greet.</p></div>
+      <a class="btn btn-dark" href="mailto:naturetails01@gmail.com?subject=Dog%20walking%20enquiry"><svg><use href="#mail"/></svg> Email us</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow"><svg><use href="#paw"/></svg> Contact</span>
+      <h2>Let's get your dog <span class="hl">outdoors</span></h2>
+      <p class="lead">Tell us about your dog and the days you need, and we'll get back to you to arrange a meet &amp; greet.</p>
+      <div class="cinfo">
+        <a class="ci" href="mailto:naturetails01@gmail.com"><span class="ic"><svg><use href="#mail"/></svg></span><div><b>Email</b><span>naturetails01@gmail.com</span></div></a>
+        <a class="ci" href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#fb"/></svg></span><div><b>Facebook</b><span>Nature Tails Dog Walking</span></div></a>
+        <div class="ci"><span class="ic"><svg><use href="#pin"/></svg></span><div><b>Area</b><span>Kilmarnock, Ayrshire, Scotland</span></div></div>
+      </div>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <h3>Book a meet &amp; greet</h3>
+      <div class="row2">
+        <div class="fld"><label for="fn">Your name</label><input id="fn" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="fd">Dog's name &amp; breed</label><input id="fd" name="dog" placeholder="e.g. Bonnie, Cocker Spaniel"></div>
+      </div>
+      <div class="row2">
+        <div class="fld"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="fld"><label for="fs">Service</label><select id="fs" name="service"><option>Group adventure walk</option><option>Solo walk</option><option>Puppy / drop-in visit</option><option>Not sure yet</option></select></div>
+      </div>
+      <div class="fld"><label for="fm">Days, times &amp; anything we should know</label><textarea id="fm" name="msg" placeholder="e.g. Mon, Wed &amp; Fri around lunchtime. Loves balls, a bit shy with big dogs."></textarea></div>
+      <button class="btn btn-dark" type="submit"><svg><use href="#send"/></svg> Send enquiry</button>
+      <small>This opens your email app with your details filled in, ready to send to Nature Tails.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a href="#top" class="brand"><span class="brand-mark"><img src="/img/dog-black.png" alt="" width="132" height="112"></span><span class="brand-name">NATURE TAILS<small>DOG WALKING · KILMARNOCK</small></span></a>
+        <p>Do your furry friends need walked? We'll lead the way. Friendly countryside dog walking in Kilmarnock, Ayrshire.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a>
+          <a href="mailto:naturetails01@gmail.com" aria-label="Email"><svg><use href="#mail"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#pack">The Pack</a></li><li><a href="#reviews">Reviews</a></li></ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul><li><a href="mailto:naturetails01@gmail.com">naturetails01@gmail.com</a></li><li><a href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener">Facebook</a></li><li>Kilmarnock, Ayrshire</li></ul>
+      </div>
+    </div>
+    <div class="ftr-bot"><span>© <span id="yr">2026</span> Nature Tails Dog Walking. All rights reserved.</span><span>Made with <span style="color:var(--teal)">♥</span> for happy dogs</span></div>
+  </div>
+</footer>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><svg><use href="#close"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><svg><use href="#arrow"/></svg></button>
+</div>
+
+<!-- dog snowfall -->
+<canvas id="snow" aria-hidden="true"></canvas>
+<button class="snow-toggle" id="snowBtn" aria-pressed="true" aria-label="Toggle dog snowfall"><svg><use href="#snowflake"/></svg><span>Snow: on</span></button>
+
+<!-- chatbot -->
+<div class="chat-hint" id="chatHint">Questions? Ask our assistant 🐾</div>
+<button class="chat-fab" id="chatFab" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chat"><img src="/img/dog-white.png" alt="" width="132" height="112"><svg class="x"><use href="#close"/></svg><span class="dot"></span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Nature Tails assistant">
+  <div class="chat-hd">
+    <span class="av"><img src="/img/dog-black.png" alt=""></span>
+    <div><b>Nature Tails Assistant</b><small>Online · replies instantly</small></div>
+    <button class="cls" id="chatClose" aria-label="Close chat"><svg><use href="#close"/></svg></button>
+  </div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chips" id="chips">
+    <button>What services do you offer?</button>
+    <button>Which areas do you cover?</button>
+    <button>How do I book?</button>
+    <button>Prices?</button>
+  </div>
+  <form class="chat-in" id="chatForm" autocomplete="off">
+    <input id="chatInput" placeholder="Ask about walks, booking…" aria-label="Type your message" maxlength="500">
+    <button type="submit" aria-label="Send"><svg><use href="#send"/></svg></button>
+  </form>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var FB='https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/', EMAIL='naturetails01@gmail.com';
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  /* header + menu */
+  var hdr=document.getElementById('hdr'),burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+  addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>8)},{passive:true});
+  function setMenu(o){mnav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu')}
+  burger.addEventListener('click',function(){setMenu(!mnav.classList.contains('open'))});
+  mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  addEventListener('resize',function(){if(innerWidth>920)setMenu(false)});
+
+  /* reveal */
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+
+  /* lightbox */
+  var items=[].slice.call(document.querySelectorAll('#gal button')),lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),cur=0,lastFocus;
+  function show(i){cur=(i+items.length)%items.length;var b=items[cur];lbImg.src=b.dataset.full;lbImg.alt=b.querySelector('img').alt}
+  items.forEach(function(b,i){b.addEventListener('click',function(){lastFocus=b;show(i);lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus()})});
+  function closeLb(){lb.classList.remove('open');document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+  document.getElementById('lbClose').onclick=closeLb;
+  document.getElementById('lbPrev').onclick=function(){show(cur-1)};
+  document.getElementById('lbNext').onclick=function(){show(cur+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));tx=null});
+  addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+
+  /* form -> mailto */
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,n=f.name.value.trim();
+    if(!n){f.name.focus();f.name.style.borderColor='#d33';return}
+    var body='Hi Nature Tails,\n\nName: '+n+'\nDog: '+f.dog.value+'\nPhone: '+f.phone.value+'\nService: '+f.service.value+'\n\n'+f.msg.value+'\n';
+    location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Meet & greet enquiry from '+n)+'&body='+encodeURIComponent(body);
+  });
+
+  /* ---------- dog snowfall ---------- */
+  var cv=document.getElementById('snow'),ctx=cv.getContext('2d'),btn=document.getElementById('snowBtn');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var on=!reduce,parts=[],W=0,H=0,DPR=1,raf=0,last=0;
+  try{var s=localStorage.getItem('nt-snow');if(s!==null)on=s==='1'}catch(e){}
+  var dogImg=new Image();dogImg.src='/img/dog-teal.png';
+  var dogDark=new Image();dogDark.src='/img/dog-black.png';
+  var pawPath=new Path2D('M12 13.2c-2.9 0-6 2.7-6 5.3 0 1.5 1.1 2.3 2.4 2.3 1.4 0 2.2-.8 3.6-.8s2.2.8 3.6.8c1.3 0 2.4-.8 2.4-2.3 0-2.6-3.1-5.3-6-5.3zM5.3 12.6c1.3-.4 1.8-2 1.3-3.6S4.7 6.5 3.4 6.9 1.6 8.9 2.1 10.5s1.9 2.5 3.2 2.1zm4-3.3c1.5 0 2.6-1.6 2.6-3.6S10.8 2.1 9.3 2.1 6.7 3.7 6.7 5.7s1.1 3.6 2.6 3.6zm5.4 0c1.5 0 2.6-1.6 2.6-3.6s-1.1-3.6-2.6-3.6-2.6 1.6-2.6 3.6 1.1 3.6 2.6 3.6zm5.9-2.4c-1.3-.4-2.8.5-3.3 2.1s0 3.2 1.3 3.6 2.8-.5 3.3-2.1-.1-3.2-1.3-3.6z');
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  function mk(top){
+    var r=Math.random(),t=r<.42?'dog':(r<.72?'paw':'flake');
+    var size=t==='dog'?rnd(20,38):t==='paw'?rnd(13,22):rnd(3,6.5);
+    return{t:t,x:rnd(0,W),y:top?rnd(-H,0)-40:rnd(-40,H),s:size,vy:rnd(.35,.95)*(t==='flake'?1.15:1),sw:rnd(.4,1.4),ph:rnd(0,6.28),rot:rnd(-.5,.5),vr:rnd(-.01,.01),a:t==='flake'?rnd(.75,1):rnd(.55,.9),dark:Math.random()<.3,flip:Math.random()<.5};
+  }
+  function size(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+    var n=Math.round(Math.min(46,Math.max(16,W/30)));while(parts.length<n)parts.push(mk(false));parts.length=n}
+  function draw(ts){
+    raf=requestAnimationFrame(draw);
+    var dt=Math.min(3,(ts-last)/16.67||1);last=ts;
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){var p=parts[i];
+      p.y+=p.vy*dt;p.ph+=.012*dt;p.x+=Math.sin(p.ph)*p.sw*.5*dt;p.rot+=p.vr*dt;
+      if(p.y>H+50||p.x<-60||p.x>W+60){parts[i]=mk(true);parts[i].y=rnd(-80,-30);continue}
+      ctx.save();ctx.globalAlpha=p.a;ctx.translate(p.x,p.y);ctx.rotate(p.rot);
+      if(p.t==='flake'){ctx.shadowColor='rgba(31,163,182,.55)';ctx.shadowBlur=4;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(0,0,p.s,0,6.283);ctx.fill();}
+      else if(p.t==='paw'){var k=p.s/24;ctx.scale(k,k);ctx.translate(-12,-12);ctx.fillStyle=p.dark?'#111':'#3EC1D3';ctx.fill(pawPath);}
+      else{var im=p.dark?dogDark:dogImg;if(im.complete&&im.naturalWidth){var w=p.s*1.18,h=w*im.naturalHeight/im.naturalWidth;if(p.flip)ctx.scale(-1,1);ctx.drawImage(im,-w/2,-h/2,w,h)}}
+      ctx.restore();
+    }
+  }
+  function start(){if(raf)return;cv.style.display='block';size();last=performance.now();raf=requestAnimationFrame(draw)}
+  function stop(){cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,W,H);cv.style.display='none'}
+  function ui(){btn.setAttribute('aria-pressed',on);btn.querySelector('span').textContent='Snow: '+(on?'on':'off')}
+  btn.addEventListener('click',function(){on=!on;try{localStorage.setItem('nt-snow',on?'1':'0')}catch(e){}ui();on?start():stop()});
+  addEventListener('resize',function(){if(raf)size()});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else if(on)start()});
+  ui();if(on)start();else cv.style.display='none';
+
+  /* ---------- chatbot ---------- */
+  var fab=document.getElementById('chatFab'),chat=document.getElementById('chat'),bodyEl=document.getElementById('chatBody'),
+      formEl=document.getElementById('chatForm'),input=document.getElementById('chatInput'),chips=document.getElementById('chips'),hint=document.getElementById('chatHint');
+  var history=[],busy=false,greeted=false;
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function linkify(s){return esc(s).replace(/(https?:\/\/[^\s)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g,'<a href="mailto:$1">$1</a>')}
+  function add(role,text){var d=document.createElement('div');d.className='msg '+(role==='user'?'me':'bot');d.innerHTML=linkify(text);bodyEl.appendChild(d);bodyEl.scrollTop=bodyEl.scrollHeight;return d}
+  function openChat(o){chat.classList.toggle('open',o);fab.classList.toggle('open',o);fab.setAttribute('aria-expanded',o);fab.setAttribute('aria-label',o?'Close chat assistant':'Open chat assistant');hint.classList.remove('show');
+    if(o&&!greeted){greeted=true;add('bot',"Hi there! 🐾 I'm the Nature Tails assistant. Ask me anything about our dog walks in Kilmarnock, or how to book a meet & greet.")}
+    if(o&&innerWidth>600)setTimeout(function(){input.focus()},250)}
+  fab.addEventListener('click',function(){openChat(!chat.classList.contains('open'))});
+  document.getElementById('chatClose').addEventListener('click',function(){openChat(false);fab.focus()});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('open'))openChat(false)});
+  setTimeout(function(){if(!chat.classList.contains('open'))hint.classList.add('show');setTimeout(function(){hint.classList.remove('show')},6000)},4500);
+
+  function local(q){q=q.toLowerCase();
+    if(/price|cost|how much|rate|£|charge/.test(q))return "Prices depend on the type and length of walk your dog needs, so we'll confirm them when you get in touch. Email "+EMAIL+" or message us on Facebook and we'll get back to you.";
+    if(/book|start|sign up|meet|available|availability|space/.test(q))return "Booking is easy! Fill in the form in the Contact section, email "+EMAIL+", or message us on Facebook. We'll arrange a meet & greet with you and your dog first.";
+    if(/area|where|cover|location|kilmarnock|near|town/.test(q))return "We're based in Kilmarnock, Ayrshire. Get in touch with your address and we'll confirm whether you're in our walking area.";
+    if(/service|offer|walk|group|solo|puppy|visit/.test(q))return "We offer group adventure walks, solo walks for dogs who prefer a quieter outing, and puppy or drop-in visits. Message us and we'll recommend what suits your dog best.";
+    if(/review|rating|recommend/.test(q))return "We have 77 reviews on our Facebook page from local dog owners: "+FB;
+    if(/contact|email|phone|call|message|facebook/.test(q))return "You can email "+EMAIL+" or message us on Facebook: "+FB;
+    if(/rain|weather|snow|wet|cold/.test(q))return "Dogs wear cosy coats on chilly days. For anything specific about walking in bad weather, ask Nature Tails directly at "+EMAIL+".";
+    if(/hi|hello|hey/.test(q))return "Hello! 🐶 How can I help? You can ask about our walks, our area or how to book.";
+    return "Great question! For that one it's best to ask Nature Tails directly: email "+EMAIL+" or message us on Facebook and we'll get back to you.";
+  }
+  function send(text){
+    text=text.trim();if(!text||busy)return;busy=true;
+    add('user',text);history.push({role:'user',content:text});input.value='';chips.style.display='none';
+    var t=document.createElement('div');t.className='msg bot';t.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';bodyEl.appendChild(t);bodyEl.scrollTop=bodyEl.scrollHeight;
+    var ctl=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(ctl)ctl.abort()},20000);
+    fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history.slice(-12)}),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.ok?r.json():Promise.reject(r.status)})
+      .then(function(j){if(!j||!j.reply)throw 0;return j.reply})
+      .catch(function(){return local(text)})
+      .then(function(reply){clearTimeout(timer);t.remove();add('bot',reply);history.push({role:'assistant',content:reply});busy=false});
+  }
+  formEl.addEventListener('submit',function(e){e.preventDefault();send(input.value)});
+  chips.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){send(b.textContent)})});
+})();
+</script>
+</body>
+</html>
