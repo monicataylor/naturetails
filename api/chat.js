@@ -7,7 +7,7 @@ const SYSTEM = `You are the friendly AI assistant on the website of Nature Tails
 FACTS YOU CAN RELY ON:
 - Business: Nature Tails Dog Walking. Tagline: "Do your furry friends need walked? We'll lead the way."
 - Location: Kilmarnock, Ayrshire (East Ayrshire), Scotland.
-- Email: naturetails01@gmail.com. Facebook page: https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/ (77 reviews on Facebook).
+- Email: naturetails01@gmail.com. Facebook page: https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/ (85+ reviews on Facebook).
 - Walks take dogs out to open green countryside fields where they can run, sniff and play with other dogs. Dogs of all kinds are walked, from spaniels and retrievers to Bernese Mountain Dogs, collies, cockapoos and terriers; dogs wear coats when it's cold or wet.
 - Services shown on the website: group adventure walks, solo walks (for nervous, reactive, older or recovering dogs), and puppy / drop-in visits.
 - How to start: get in touch (contact form on this page, email or Facebook message), then a meet & greet with the dog, then walks begin.
