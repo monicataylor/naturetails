@@ -184,6 +184,19 @@ p{margin:0 0 1em}
 .cat-panel{max-width:640px;margin:24px auto 0;text-align:center;min-height:56px}
 .cat-panel p{margin:0}
 
+/* photo carousel */
+.car{padding:clamp(30px,5vw,50px) 0;position:relative}
+.car-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--pad);scroll-padding:0 var(--pad);overscroll-behavior-x:contain}
+.car-track::-webkit-scrollbar{display:none}
+.car-track figure{margin:0;flex:0 0 clamp(240px,24vw,300px);aspect-ratio:3/4;border-radius:22px;overflow:hidden;scroll-snap-align:start;background:var(--tint2)}
+.car-track img{width:100%;height:100%;object-fit:cover}
+.car-nav{display:flex;justify-content:center;gap:12px;margin-top:22px}
+.car-nav button{width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer}
+.car-nav button:hover{background:var(--teal-d)}
+.car-nav button:disabled{opacity:.35;cursor:default;background:var(--ink)}
+.car-nav svg{width:18px;height:18px}
+@media (max-width:600px){.car-track{gap:10px}.car-track figure{flex-basis:76%;border-radius:18px}}
+
 /* testimonials */
 .tst{padding:clamp(40px,6vw,70px) 0 clamp(50px,7vw,80px)}
 .tst h2{text-align:center;margin-bottom:.2em}
@@ -521,6 +534,27 @@ p{margin:0 0 1em}
   </div>
 </section>
 
+<!-- PHOTO CAROUSEL (images only) -->
+<section class="car" aria-label="Photos from our walks">
+  <div class="car-track" id="carTrack" tabindex="0">
+    <figure><img src="/img/bernese-smile-720.webp" alt="Bernese Mountain Dog smiling" loading="lazy" width="720" height="960"></figure>
+    <figure><img src="/img/springer-720.webp" srcset="/img/springer-720.webp 720w, /img/springer-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Springer Spaniel sitting nicely" loading="lazy" width="1200" height="1600"></figure>
+    <figure><img src="/img/heeler-720.webp" alt="Heeler cross grinning" loading="lazy" width="720" height="960"></figure>
+    <figure><img src="/img/cockapoo-720.webp" srcset="/img/cockapoo-720.webp 720w, /img/cockapoo-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Cockapoo in the sunshine" loading="lazy" width="1200" height="1600"></figure>
+    <figure><img src="/img/collie-boxer-720.webp" srcset="/img/collie-boxer-720.webp 720w, /img/collie-boxer-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Border Collie and Boxer playing" loading="lazy" width="1200" height="1600"></figure>
+    <figure><img src="/img/golden-720.webp" alt="Golden Retriever on a walk" loading="lazy" width="720" height="960"></figure>
+    <figure><img src="/img/cocker-720.webp" srcset="/img/cocker-720.webp 720w, /img/cocker-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Cocker Spaniel in a fleece" loading="lazy" width="1200" height="1548"></figure>
+    <figure><img src="/img/pack-play-720.webp" alt="Dogs in coats playing together" loading="lazy" width="720" height="960"></figure>
+    <figure><img src="/img/terrier-run-720.webp" alt="Terrier running across the field" loading="lazy" width="720" height="960"></figure>
+    <figure><img src="/img/walker-pack-720.webp" srcset="/img/walker-pack-720.webp 720w, /img/walker-pack-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Dogs gathered around their walker" loading="lazy" width="1200" height="1600"></figure>
+    <figure><img src="/img/bernese-walk-720.webp" srcset="/img/bernese-walk-720.webp 720w, /img/bernese-walk-1200.webp 1200w" sizes="(max-width:600px) 76vw, 300px" alt="Bernese Mountain Dog trotting" loading="lazy" width="1200" height="1600"></figure>
+  </div>
+  <div class="car-nav">
+    <button id="carPrev" aria-label="Previous photos"><svg style="transform:rotate(180deg)"><use href="#chev"/></svg></button>
+    <button id="carNext" aria-label="Next photos"><svg><use href="#chev"/></svg></button>
+  </div>
+</section>
+
 <!-- TESTIMONIALS -->
 <section class="tst" id="reviews">
   <div class="wrap">
@@ -624,6 +658,16 @@ p{margin:0 0 1em}
   burger.addEventListener('click',function(){setMenu(!mnav.classList.contains('open'))});
   mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
   addEventListener('resize',function(){if(innerWidth>920)setMenu(false)});
+
+
+  /* photo carousel */
+  var tr=document.getElementById('carTrack'),cp=document.getElementById('carPrev'),cn=document.getElementById('carNext');
+  function step(){var f=tr.querySelector('figure');return f?f.offsetWidth+parseFloat(getComputedStyle(tr).columnGap||16):300}
+  function upd(){cp.disabled=tr.scrollLeft<=2;cn.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2}
+  cp.onclick=function(){tr.scrollBy({left:-step(),behavior:'auto'})};
+  cn.onclick=function(){tr.scrollBy({left:step(),behavior:'auto'})};
+  tr.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();cn.click()}if(e.key==='ArrowLeft'){e.preventDefault();cp.click()}});
 
   /* service category tabs */
   var tabs=[].slice.call(document.querySelectorAll('#catList button')),panel=document.querySelector('#catPanel p'),ci=tabs.findIndex(function(t){return t.classList.contains('on')});
