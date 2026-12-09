@@ -26,6 +26,21 @@ const MODELS = [
 ];
 
 module.exports = async (req, res) => {
+  if (req.method === 'GET' && req.query && req.query.diag === '1') {
+    const token = process.env.AI_GATEWAY_API_KEY || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN;
+    const out = { hasApiKey: !!process.env.AI_GATEWAY_API_KEY, hasOidcHeader: !!req.headers['x-vercel-oidc-token'], hasOidcEnv: !!process.env.VERCEL_OIDC_TOKEN, results: [] };
+    if (token) {
+      for (const model of MODELS) {
+        try {
+          const r = await fetch('https://ai-gateway.vercel.sh/v1/chat/completions', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` }, body: JSON.stringify({ model, max_tokens: 10, messages: [{ role: 'user', content: 'Say hi' }] }) });
+          const t = await r.text();
+          out.results.push({ model, status: r.status, body: t.slice(0, 300) });
+          if (r.ok) break;
+        } catch (e) { out.results.push({ model, error: String(e).slice(0, 200) }); }
+      }
+    }
+    return res.status(200).json(out);
+  }
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'Method not allowed' });
@@ -66,10 +81,12 @@ module.exports = async (req, res) => {
         if (reply) return res.status(200).json({ reply: String(reply).trim(), model });
       }
       lastErr = `${model}: ${r.status}`;
+      console.error('AI gateway error', lastErr, (await r.text().catch(() => '')).slice(0, 300));
       if (r.status === 401 || r.status === 403) break;
     }
     return res.status(502).json({ error: 'AI unavailable', detail: lastErr });
   } catch (e) {
+    console.error('chat error', e);
     return res.status(500).json({ error: 'Server error' });
   }
 };
