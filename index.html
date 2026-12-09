@@ -47,11 +47,11 @@ p{margin:0 0 1em}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:700 .95rem var(--f);padding:13px 24px;border-radius:99px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;white-space:nowrap;min-height:48px}
 .btn svg{width:17px;height:17px;flex:none}
 .btn-p{background:var(--teal);color:var(--ink);box-shadow:0 10px 22px -12px rgba(31,163,182,.9)}
-.btn-p:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-p:hover{background:var(--ink);color:#fff}
 .btn-o{background:#fff;color:var(--ink);border-color:var(--ink)}
-.btn-o:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-o:hover{background:var(--ink);color:#fff}
 .btn-w{background:#fff;color:var(--ink)}
-.btn-w:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-w:hover{background:var(--ink);color:#fff}
 .paws-bg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%233EC1D3' fill-opacity='.09'%3E%3Cg transform='translate(14 18) rotate(-20) scale(1.1)'%3E%3Cpath d='M12 13.2c-2.9 0-6 2.7-6 5.3 0 1.5 1.1 2.3 2.4 2.3 1.4 0 2.2-.8 3.6-.8s2.2.8 3.6.8c1.3 0 2.4-.8 2.4-2.3 0-2.6-3.1-5.3-6-5.3zM5.3 12.6c1.3-.4 1.8-2 1.3-3.6S4.7 6.5 3.4 6.9 1.6 8.9 2.1 10.5s1.9 2.5 3.2 2.1zm4-3.3c1.5 0 2.6-1.6 2.6-3.6S10.8 2.1 9.3 2.1 6.7 3.7 6.7 5.7s1.1 3.6 2.6 3.6zm5.4 0c1.5 0 2.6-1.6 2.6-3.6s-1.1-3.6-2.6-3.6-2.6 1.6-2.6 3.6 1.1 3.6 2.6 3.6zm5.9-2.4c-1.3-.4-2.8.5-3.3 2.1s0 3.2 1.3 3.6 2.8-.5 3.3-2.1-.1-3.2-1.3-3.6z'/%3E%3C/g%3E%3Cg transform='translate(72 66) rotate(25) scale(.85)'%3E%3Cpath d='M12 13.2c-2.9 0-6 2.7-6 5.3 0 1.5 1.1 2.3 2.4 2.3 1.4 0 2.2-.8 3.6-.8s2.2.8 3.6.8c1.3 0 2.4-.8 2.4-2.3 0-2.6-3.1-5.3-6-5.3zM5.3 12.6c1.3-.4 1.8-2 1.3-3.6S4.7 6.5 3.4 6.9 1.6 8.9 2.1 10.5s1.9 2.5 3.2 2.1zm4-3.3c1.5 0 2.6-1.6 2.6-3.6S10.8 2.1 9.3 2.1 6.7 3.7 6.7 5.7s1.1 3.6 2.6 3.6zm5.4 0c1.5 0 2.6-1.6 2.6-3.6s-1.1-3.6-2.6-3.6-2.6 1.6-2.6 3.6 1.1 3.6 2.6 3.6zm5.9-2.4c-1.3-.4-2.8.5-3.3 2.1s0 3.2 1.3 3.6 2.8-.5 3.3-2.1-.1-3.2-1.3-3.6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
 .deco-paw{position:absolute;width:30px;height:30px;color:var(--teal);opacity:.22;pointer-events:none}
 
@@ -97,11 +97,10 @@ p{margin:0 0 1em}
 .hero-blob{position:absolute;inset:6% 2% 0 6%;background:var(--ink);border-radius:52% 48% 40% 60% / 56% 44% 56% 44%}
 .hero-photo{position:absolute;inset:0 0 6% 10%;border-radius:47% 53% 38% 62% / 58% 42% 58% 42%;overflow:hidden}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.hero-chip{position:absolute;left:0;bottom:12%;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:11px 15px;display:flex;align-items:center;gap:10px;font-weight:900;color:var(--head);font-size:.9rem;line-height:1.2;animation:bob 5s ease-in-out infinite}
+.hero-chip{position:absolute;left:0;bottom:12%;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:11px 15px;display:flex;align-items:center;gap:10px;font-weight:900;color:var(--head);font-size:.9rem;line-height:1.2}
 .hero-chip small{display:block;font-weight:700;color:var(--text);font-size:.76rem}
 .hero-chip .ic{width:38px;height:38px;border-radius:50%;background:var(--teal);display:grid;place-items:center}
 .hero-chip .ic svg{width:20px;height:20px;color:var(--ink)}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 
 /* hassle-free row */
 .intro{padding:clamp(50px,7vw,80px) 0 20px}
@@ -217,7 +216,6 @@ p{margin:0 0 1em}
 .info{padding:22px 0 clamp(50px,7vw,80px)}
 .info .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .pill{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;text-decoration:none;color:var(--head);font-weight:700;font-size:.88rem;line-height:1.35;min-width:0;transition:transform .2s}
-a.pill:hover{transform:translateY(-3px)}
 .pill i{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
 .pill i svg{width:18px;height:18px;color:var(--teal-dd)}
 .pill span{overflow-wrap:anywhere}
@@ -239,14 +237,8 @@ a.pill:hover{transform:translateY(-3px)}
 .social svg{width:17px;height:17px}
 .ftr-bot{border-top:1px solid var(--line);margin-top:36px;padding:18px 0 calc(18px + env(safe-area-inset-bottom));text-align:center;font-size:.85rem}
 
-/* snowfall */
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
-.snow-toggle{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--ink);color:var(--ink);font:700 .82rem var(--f);padding:9px 14px;border-radius:99px;cursor:pointer;box-shadow:var(--shadow-sm)}
-.snow-toggle svg{width:16px;height:16px}
-
 /* chat */
 .chat-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:90;width:64px;height:64px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);transition:transform .25s}
-.chat-fab:hover{transform:scale(1.06)}
 .chat-fab img{width:36px;height:auto}
 .chat-fab .x{display:none;width:24px;height:24px}
 .chat-fab.open img{display:none}.chat-fab.open .x{display:block}
@@ -283,12 +275,8 @@ a.pill:hover{transform:translateY(-3px)}
 .chat-in button svg{width:19px;height:19px}
 
 
-.snow-toggle{border-width:1.5px;font-family:var(--f)}
 .chat-hd b{font-family:var(--logo)}
-.chips button,.snow-toggle{font-family:var(--f)}
-
-.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
+.chips button,
 
 @media (max-width:1040px){
   .nav a{padding:8px 8px;font-size:.88rem}
@@ -352,16 +340,13 @@ a.pill:hover{transform:translateY(-3px)}
   .chat{right:10px;left:10px;width:auto;bottom:calc(86px + env(safe-area-inset-bottom));height:min(540px,calc(100dvh - 110px))}
   .chat-fab{width:58px;height:58px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
   .chat-hint{display:none}
-  .snow-toggle span{display:none}
-  .snow-toggle{padding:0;width:44px;height:44px;justify-content:center;left:14px}
-}
+    }
 @media (max-width:370px){
   .cta-in{padding-left:18px;padding-top:150px;text-align:center;align-items:center}
   .cta-img{left:50%;transform:translateX(-50%);top:-1px;bottom:auto;border-radius:0 0 999px 999px;border:5px solid #fff;border-top:0;width:104px;height:130px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .rv{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -438,12 +423,12 @@ a.pill:hover{transform:translateY(-3px)}
 <!-- HASSLE FREE -->
 <section class="intro">
   <div class="wrap">
-    <div class="intro-dog rv"><img src="/img/golden-sq.webp" alt="Golden Retriever" loading="lazy" width="420" height="420"></div>
-    <div class="intro-txt rv">
+    <div class="intro-dog"><img src="/img/golden-sq.webp" alt="Golden Retriever" loading="lazy" width="420" height="420"></div>
+    <div class="intro-txt">
       <small>How We Make Dog Walking Hassle-Free</small>
       <h2>Leaving your dog at home while you're at work can be stressful. We make sure they get out and about.</h2>
     </div>
-    <div class="stories rv">
+    <div class="stories">
       <span><img src="/img/cocker-sq.webp" alt="Cocker Spaniel in a fleece" loading="lazy" width="420" height="420"></span>
       <a href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener" aria-label="See walk stories on Facebook"><img src="/img/collie-sq.webp" alt="" loading="lazy" width="420" height="420"><b>See Stories</b></a>
     </div>
@@ -453,18 +438,18 @@ a.pill:hover{transform:translateY(-3px)}
 <!-- STATS -->
 <section class="stats">
   <div class="wrap">
-    <div class="stat rv"><span class="ic c1"><svg><use href="#star"/></svg></span><div><b>85+</b><span>Facebook Reviews</span></div></div>
-    <div class="stat rv"><span class="ic c2"><svg><use href="#pin"/></svg></span><div><b>Local</b><span>Kilmarnock Based</span></div></div>
-    <div class="stat rv"><span class="ic c3"><svg><use href="#users"/></svg></span><div><b>Group</b><span>&amp; Solo Walks</span></div></div>
-    <div class="stat rv"><span class="ic c4"><svg><use href="#heart"/></svg></span><div><b>All</b><span>Breeds Welcome</span></div></div>
+    <div class="stat"><span class="ic c1"><svg><use href="#star"/></svg></span><div><b>85+</b><span>Facebook Reviews</span></div></div>
+    <div class="stat"><span class="ic c2"><svg><use href="#pin"/></svg></span><div><b>Local</b><span>Kilmarnock Based</span></div></div>
+    <div class="stat"><span class="ic c3"><svg><use href="#users"/></svg></span><div><b>Group</b><span>&amp; Solo Walks</span></div></div>
+    <div class="stat"><span class="ic c4"><svg><use href="#heart"/></svg></span><div><b>All</b><span>Breeds Welcome</span></div></div>
   </div>
 </section>
 
 <!-- HOW TO CARE -->
 <section class="care">
   <div class="wrap">
-    <div class="care-art rv"><div class="bl"><img src="/img/walker-pack-1200.webp" srcset="/img/walker-pack-720.webp 720w, /img/walker-pack-1200.webp 1200w" sizes="(max-width: 920px) 86vw, 40vw" alt="Labrador, Golden Retriever and Springer Spaniel with their Nature Tails walker" loading="lazy" width="1200" height="1600"></div></div>
-    <div class="txt rv">
+    <div class="care-art"><div class="bl"><img src="/img/walker-pack-1200.webp" srcset="/img/walker-pack-720.webp 720w, /img/walker-pack-1200.webp 1200w" sizes="(max-width: 920px) 86vw, 40vw" alt="Labrador, Golden Retriever and Springer Spaniel with their Nature Tails walker" loading="lazy" width="1200" height="1600"></div></div>
+    <div class="txt">
       <h2><span class="u">How</span> we take care of your dogs</h2>
       <p>As a dog owner, leaving your best friend at home while you're on holiday or at work can be stressful.</p>
       <p>Finding the right person to walk your dog may seem easy, but it can be a challenge. That's where Nature Tails comes in: making sure your dog gets fresh air, exercise, company and the care they deserve.</p>
@@ -486,14 +471,14 @@ a.pill:hover{transform:translateY(-3px)}
 <section class="about" id="about">
   <div class="paws-bg" style="position:absolute;inset:0"></div>
   <div class="wrap">
-    <div class="txt rv">
+    <div class="txt">
       <span class="label">About Us</span>
       <h2><span class="u">Dogs</span> live for the day, the walk, the moment.</h2>
       <p>Every dog we walk is treated like one of our own. Our motto is simple: care for every dog as if they were ours.</p>
       <p>Your dog's safety and happiness always come first, from the first meet &amp; greet to every muddy walk after. Contact Nature Tails to arrange your dog's first walk today!</p>
       <a class="btn btn-p" href="#contact">About Us</a>
     </div>
-    <div class="about-art rv">
+    <div class="about-art">
       <div class="bg"></div>
       <div class="ph"><img src="/img/bernese-smile-720.webp" alt="Bernese Mountain Dog smiling up at the camera" loading="lazy" width="720" height="960"></div>
       <a class="play" href="https://www.facebook.com/p/Nature-tails-dog-walking-100078950852850/" target="_blank" rel="noopener">See our walks and how we work!<i><svg><use href="#play"/></svg></i></a>
@@ -504,8 +489,8 @@ a.pill:hover{transform:translateY(-3px)}
 <!-- SERVICES -->
 <section class="svc" id="services">
   <div class="wrap">
-    <div class="svc-art rv"><div class="bl"><img src="/img/pack-play-720.webp" alt="A happy pack of dogs playing in a field" loading="lazy" width="720" height="960"></div></div>
-    <div class="txt rv">
+    <div class="svc-art"><div class="bl"><img src="/img/pack-play-720.webp" alt="A happy pack of dogs playing in a field" loading="lazy" width="720" height="960"></div></div>
+    <div class="txt">
       <h2><span class="u">Our</span> Services</h2>
       <p>We're dog lovers who genuinely care for you and your dog, with walks built around your routine.</p>
       <ul>
@@ -553,7 +538,7 @@ a.pill:hover{transform:translateY(-3px)}
       <span class="av a9"><img src="/img/walker-sq.webp" alt="" loading="lazy"></span>
       <div class="tst-main"><img src="/img/bernese-sq.webp" alt="Happy Nature Tails dog"></div>
     </div>
-    <div class="tst-q rv">
+    <div class="tst-q">
       <!-- REVIEWS: add real quotes here -->
       <q>85+ local dog owners have left reviews for Nature Tails on Facebook. Have a read and see why their dogs can't wait for walk time!</q>
       <b>Nature Tails Dog Walking</b>
@@ -566,7 +551,7 @@ a.pill:hover{transform:translateY(-3px)}
 <!-- CTA -->
 <section class="cta" id="contact">
   <div class="wrap">
-    <div class="cta-in rv">
+    <div class="cta-in">
       <div class="paws-bg"></div>
       <div class="cta-img"><img src="/img/collie-sq.webp" alt="Border Collie on a walk" width="720" height="960"></div>
       <h2>Let's Start Your Dog's Next Adventure...</h2>
@@ -605,10 +590,6 @@ a.pill:hover{transform:translateY(-3px)}
   <div class="ftr-bot">Copyright © <span id="yr">2026</span> Nature Tails Dog Walking. All rights reserved.</div>
 </footer>
 
-<!-- dog snowfall -->
-<canvas id="snow" aria-hidden="true"></canvas>
-<button class="snow-toggle" id="snowBtn" aria-pressed="true" aria-label="Toggle dog snowfall"><svg><use href="#snowflake"/></svg><span>Snow: on</span></button>
-
 <!-- chatbot -->
 <div class="chat-hint" id="chatHint">Questions? Ask our assistant 🐾</div>
 <button class="chat-fab" id="chatFab" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chat"><img src="/img/dog-white.png" alt="" width="132" height="112"><svg class="x"><use href="#close"/></svg><span class="dot"></span></button>
@@ -643,8 +624,6 @@ a.pill:hover{transform:translateY(-3px)}
   burger.addEventListener('click',function(){setMenu(!mnav.classList.contains('open'))});
   mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
   addEventListener('resize',function(){if(innerWidth>920)setMenu(false)});
-  var rv=document.querySelectorAll('.rv');
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});rv.forEach(function(el){io.observe(el)})}else rv.forEach(function(el){el.classList.add('in')});
 
   /* service category tabs */
   var tabs=[].slice.call(document.querySelectorAll('#catList button')),panel=document.querySelector('#catPanel p'),ci=tabs.findIndex(function(t){return t.classList.contains('on')});
@@ -653,45 +632,7 @@ a.pill:hover{transform:translateY(-3px)}
   document.getElementById('catPrev').onclick=function(){pick(ci-1)};document.getElementById('catNext').onclick=function(){pick(ci+1)};
   pick(ci);
 
-/* ---------- dog snowfall ---------- */
-  var cv=document.getElementById('snow'),ctx=cv.getContext('2d'),btn=document.getElementById('snowBtn');
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var on=!reduce,parts=[],W=0,H=0,DPR=1,raf=0,last=0;
-  try{var s=localStorage.getItem('nt-snow');if(s!==null)on=s==='1'}catch(e){}
-  var dogImg=new Image();dogImg.src='/img/dog-teal.png';
-  var dogDark=new Image();dogDark.src='/img/dog-black.png';
-  var pawPath=new Path2D('M12 13.2c-2.9 0-6 2.7-6 5.3 0 1.5 1.1 2.3 2.4 2.3 1.4 0 2.2-.8 3.6-.8s2.2.8 3.6.8c1.3 0 2.4-.8 2.4-2.3 0-2.6-3.1-5.3-6-5.3zM5.3 12.6c1.3-.4 1.8-2 1.3-3.6S4.7 6.5 3.4 6.9 1.6 8.9 2.1 10.5s1.9 2.5 3.2 2.1zm4-3.3c1.5 0 2.6-1.6 2.6-3.6S10.8 2.1 9.3 2.1 6.7 3.7 6.7 5.7s1.1 3.6 2.6 3.6zm5.4 0c1.5 0 2.6-1.6 2.6-3.6s-1.1-3.6-2.6-3.6-2.6 1.6-2.6 3.6 1.1 3.6 2.6 3.6zm5.9-2.4c-1.3-.4-2.8.5-3.3 2.1s0 3.2 1.3 3.6 2.8-.5 3.3-2.1-.1-3.2-1.3-3.6z');
-  function rnd(a,b){return a+Math.random()*(b-a)}
-  function mk(top){
-    var r=Math.random(),t=r<.42?'dog':(r<.72?'paw':'flake');
-    var size=t==='dog'?rnd(20,38):t==='paw'?rnd(13,22):rnd(3,6.5);
-    return{t:t,x:rnd(0,W),y:top?rnd(-H,0)-40:rnd(-40,H),s:size,vy:rnd(.35,.95)*(t==='flake'?1.15:1),sw:rnd(.4,1.4),ph:rnd(0,6.28),rot:rnd(-.5,.5),vr:rnd(-.01,.01),a:t==='flake'?rnd(.75,1):rnd(.55,.9),dark:Math.random()<.3,flip:Math.random()<.5};
-  }
-  function size(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
-    var n=Math.round(Math.min(46,Math.max(16,W/30)));while(parts.length<n)parts.push(mk(false));parts.length=n}
-  function draw(ts){
-    raf=requestAnimationFrame(draw);
-    var dt=Math.min(3,(ts-last)/16.67||1);last=ts;
-    ctx.clearRect(0,0,W,H);
-    for(var i=0;i<parts.length;i++){var p=parts[i];
-      p.y+=p.vy*dt;p.ph+=.012*dt;p.x+=Math.sin(p.ph)*p.sw*.5*dt;p.rot+=p.vr*dt;
-      if(p.y>H+50||p.x<-60||p.x>W+60){parts[i]=mk(true);parts[i].y=rnd(-80,-30);continue}
-      ctx.save();ctx.globalAlpha=p.a;ctx.translate(p.x,p.y);ctx.rotate(p.rot);
-      if(p.t==='flake'){ctx.shadowColor='rgba(31,163,182,.55)';ctx.shadowBlur=4;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(0,0,p.s,0,6.283);ctx.fill();}
-      else if(p.t==='paw'){var k=p.s/24;ctx.scale(k,k);ctx.translate(-12,-12);ctx.fillStyle=p.dark?'#111':'#3EC1D3';ctx.fill(pawPath);}
-      else{var im=p.dark?dogDark:dogImg;if(im.complete&&im.naturalWidth){var w=p.s*1.18,h=w*im.naturalHeight/im.naturalWidth;if(p.flip)ctx.scale(-1,1);ctx.drawImage(im,-w/2,-h/2,w,h)}}
-      ctx.restore();
-    }
-  }
-  function start(){if(raf)return;cv.style.display='block';size();last=performance.now();raf=requestAnimationFrame(draw)}
-  function stop(){cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,W,H);cv.style.display='none'}
-  function ui(){btn.setAttribute('aria-pressed',on);btn.querySelector('span').textContent='Snow: '+(on?'on':'off')}
-  btn.addEventListener('click',function(){on=!on;try{localStorage.setItem('nt-snow',on?'1':'0')}catch(e){}ui();on?start():stop()});
-  addEventListener('resize',function(){if(raf)size()});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else if(on)start()});
-  ui();if(on)start();else cv.style.display='none';
-
-  /* ---------- chatbot ---------- */
+/* ---------- chatbot ---------- */
   var fab=document.getElementById('chatFab'),chat=document.getElementById('chat'),bodyEl=document.getElementById('chatBody'),
       formEl=document.getElementById('chatForm'),input=document.getElementById('chatInput'),chips=document.getElementById('chips'),hint=document.getElementById('chatHint');
   var history=[],busy=false,greeted=false;
