@@ -26,21 +26,6 @@ const MODELS = [
 ];
 
 module.exports = async (req, res) => {
-  if (req.method === 'GET' && req.query && req.query.diag === '1') {
-    const token = process.env.AI_GATEWAY_API_KEY || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN;
-    const out = { hasApiKey: !!process.env.AI_GATEWAY_API_KEY, hasOidcHeader: !!req.headers['x-vercel-oidc-token'], hasOidcEnv: !!process.env.VERCEL_OIDC_TOKEN, results: [] };
-    if (token) {
-      for (const model of MODELS) {
-        try {
-          const r = await fetch('https://ai-gateway.vercel.sh/v1/chat/completions', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` }, body: JSON.stringify({ model, max_tokens: 10, messages: [{ role: 'user', content: 'Say hi' }] }) });
-          const t = await r.text();
-          out.results.push({ model, status: r.status, body: t.slice(0, 300) });
-          if (r.ok) break;
-        } catch (e) { out.results.push({ model, error: String(e).slice(0, 200) }); }
-      }
-    }
-    return res.status(200).json(out);
-  }
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'Method not allowed' });
@@ -57,32 +42,35 @@ module.exports = async (req, res) => {
       return res.status(400).json({ error: 'No message' });
     }
 
-    const token =
-      process.env.AI_GATEWAY_API_KEY ||
-      req.headers['x-vercel-oidc-token'] ||
-      process.env.VERCEL_OIDC_TOKEN;
-    if (!token) return res.status(503).json({ error: 'AI not configured' });
+    // Providers, tried in order. Any one working is enough.
+    const providers = [];
+    if (process.env.GEMINI_API_KEY) providers.push({ url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: process.env.GEMINI_API_KEY, models: ['gemini-2.5-flash', 'gemini-2.0-flash'] });
+    if (process.env.GROQ_API_KEY) providers.push({ url: 'https://api.groq.com/openai/v1/chat/completions', key: process.env.GROQ_API_KEY, models: ['llama-3.3-70b-versatile', 'llama-3.1-8b-instant'] });
+    if (process.env.OPENAI_API_KEY) providers.push({ url: 'https://api.openai.com/v1/chat/completions', key: process.env.OPENAI_API_KEY, models: ['gpt-4o-mini'] });
+    const gw = process.env.AI_GATEWAY_API_KEY || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN;
+    if (gw) providers.push({ url: 'https://ai-gateway.vercel.sh/v1/chat/completions', key: gw, models: MODELS });
+    if (!providers.length) return res.status(503).json({ error: 'AI not configured' });
 
     let lastErr = '';
-    for (const model of MODELS) {
-      const r = await fetch('https://ai-gateway.vercel.sh/v1/chat/completions', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-        body: JSON.stringify({
-          model,
-          max_tokens: 350,
-          temperature: 0.4,
-          messages: [{ role: 'system', content: SYSTEM }, ...messages],
-        }),
-      });
-      if (r.ok) {
-        const j = await r.json();
-        const reply = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
-        if (reply) return res.status(200).json({ reply: String(reply).trim(), model });
+    for (const p of providers) {
+      for (const model of p.models) {
+        let r;
+        try {
+          r = await fetch(p.url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${p.key}` },
+            body: JSON.stringify({ model, max_tokens: 350, temperature: 0.4, messages: [{ role: 'system', content: SYSTEM }, ...messages] }),
+          });
+        } catch (e) { lastErr = `${model}: ${e}`; continue; }
+        if (r.ok) {
+          const j = await r.json();
+          const reply = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
+          if (reply) return res.status(200).json({ reply: String(reply).trim(), model });
+        }
+        lastErr = `${model}: ${r.status}`;
+        console.error('AI provider error', lastErr, (await r.text().catch(() => '')).slice(0, 300));
+        if (r.status === 401 || r.status === 403) break; // bad/blocked key: skip to next provider
       }
-      lastErr = `${model}: ${r.status}`;
-      console.error('AI gateway error', lastErr, (await r.text().catch(() => '')).slice(0, 300));
-      if (r.status === 401 || r.status === 403) break;
     }
     return res.status(502).json({ error: 'AI unavailable', detail: lastErr });
   } catch (e) {

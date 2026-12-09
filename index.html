@@ -691,16 +691,29 @@ p{margin:0 0 1em}
   addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('open'))openChat(false)});
   setTimeout(function(){if(!chat.classList.contains('open'))hint.classList.add('show');setTimeout(function(){hint.classList.remove('show')},6000)},4500);
 
-  function local(q){q=q.toLowerCase();
-    if(/price|cost|how much|rate|£|charge/.test(q))return "Prices depend on the type and length of walk your dog needs, so we'll confirm them when you get in touch. Email "+EMAIL+" or message us on Facebook and we'll get back to you.";
-    if(/book|start|sign up|meet|available|availability|space/.test(q))return "Booking is easy! Email "+EMAIL+" or message us on Facebook. We'll arrange a meet & greet with you and your dog first.";
-    if(/area|where|cover|location|kilmarnock|near|town/.test(q))return "We're based in Kilmarnock, Ayrshire. Get in touch with your address and we'll confirm whether you're in our walking area.";
-    if(/service|offer|walk|group|solo|puppy|visit/.test(q))return "We offer group adventure walks, solo walks for dogs who prefer a quieter outing, and puppy or drop-in visits. Message us and we'll recommend what suits your dog best.";
-    if(/review|rating|recommend/.test(q))return "We have 85+ reviews on our Facebook page from local dog owners: "+FB;
-    if(/contact|email|phone|call|message|facebook/.test(q))return "You can email "+EMAIL+" or message us on Facebook: "+FB;
-    if(/rain|weather|snow|wet|cold/.test(q))return "Dogs wear cosy coats on chilly days. For anything specific about walking in bad weather, ask Nature Tails directly at "+EMAIL+".";
-    if(/hi|hello|hey/.test(q))return "Hello! 🐶 How can I help? You can ask about our walks, our area or how to book.";
-    return "Great question! For that one it's best to ask Nature Tails directly: email "+EMAIL+" or message us on Facebook and we'll get back to you.";
+  var KB=[
+    [/price|cost|how much|rate|£|charge|fee|cheap|expensive/,"Prices depend on the type of walk (group, solo or a visit) and how often your dog needs it. Nature Tails will give you a clear price when you get in touch: email "+EMAIL+" or message us on Facebook."],
+    [/book|start|sign ?up|enrol|join|new client|get started|meet|greet/,"Getting started is easy: 1) email "+EMAIL+" or message us on Facebook with your dog's name, breed and the days you need, 2) we arrange a meet & greet with you and your dog, 3) the walks begin! 🐾"],
+    [/area|where|cover|location|kilmarnock|near|town|postcode|ayrshire|travel|come to/,"Nature Tails is based in Kilmarnock, Ayrshire. Send us your area by email ("+EMAIL+") or on Facebook and we'll confirm whether we can collect your dog."],
+    [/group|pack|other dogs|social|how many dogs/,"Group adventure walks are social countryside walks with a small, friendly pack, great for confident, playful dogs who love company. We'll match your dog with dogs who suit their energy."],
+    [/solo|one.to.one|1:1|alone|nervous|reactive|anxious|shy|old|senior|elderly|recover/,"Solo walks are one-to-one outings for nervous, reactive, older or recovering dogs who do best with a calmer, quieter walk. Just tell us about your dog and we'll suggest what suits them."],
+    [/pupp|young|vaccin/,"We offer puppy visits: shorter visits with a toilet break, some play, gentle training and company while you're at work. Let us know your puppy's age when you get in touch."],
+    [/drop.?in|visit|pop in|toilet|let out/,"Drop-in visits are a quick pop-in at home for a toilet break, fresh water and a cuddle during the day."],
+    [/service|offer|do you do|what do you|walk/,"We offer group adventure walks, solo walks, puppy visits and drop-ins around Kilmarnock. Which one sounds right for your dog? I can tell you more about any of them."],
+    [/review|rating|recommend|trust|good|testimonial/,"Nature Tails has 85+ reviews on Facebook from local dog owners. You can read them here: "+FB],
+    [/contact|email|phone|call|number|message|facebook|reach|get in touch/,"You can email "+EMAIL+" or message Nature Tails on Facebook: "+FB],
+    [/rain|weather|snow|wet|cold|winter|coat|mud|dirty/,"Dogs wear cosy coats on chilly days, and the walks happen out in the countryside, so expect happy, muddy paws! For anything specific about bad weather, just ask at "+EMAIL+"."],
+    [/hour|time|when|day|weekend|morning|afternoon|available|availability|space/,"Walk days and times are arranged around your routine. Let us know the days and times you need by email ("+EMAIL+") or Facebook and we'll check availability."],
+    [/insur|qualif|first aid|dbs|licen|safe|safety/,"Your dog's safety and happiness always come first. For details about insurance or qualifications, please ask Nature Tails directly at "+EMAIL+" and they'll be happy to share them."],
+    [/breed|size|big|large|small|all dogs/,"All kinds of dogs head out with Nature Tails, from spaniels and retrievers to Bernese Mountain Dogs, collies, cockapoos and terriers. Tell us about yours!"],
+    [/cat|rabbit|other pet|sitting|board|overnight|holiday/,"Nature Tails focuses on dog walking and visits. For anything else, like pet sitting while you're away, ask at "+EMAIL+" and we'll let you know what's possible."],
+    [/photo|picture|update|pic/,"You can see lots of photos from our walks on our Facebook page: "+FB],
+    [/thank|cheers|great|brilliant|lovely|perfect/,"You're welcome! 🐶 Anything else I can help with?"],
+    [/^(hi|hello|hey|hiya|good (morning|afternoon|evening))\b/,"Hello! 🐾 How can I help? You can ask about our walks, the area we cover or how to book."]
+  ];
+  function local(q){q=q.toLowerCase().trim();
+    for(var i=0;i<KB.length;i++){if(KB[i][0].test(q))return KB[i][1]}
+    return "Good question! I'm not sure about that one, but Nature Tails can help: email "+EMAIL+" or message us on Facebook ("+FB+"). You can also ask me about our walks, the area we cover, or how to book.";
   }
   function send(text){
     text=text.trim();if(!text||busy)return;busy=true;
